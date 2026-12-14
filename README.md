@@ -14,7 +14,7 @@ Promotech is a machine-learning-based classifier trained to generate a model tha
    - **Note:** The environment was made on Ubuntu 20.04, different versions of the packages could be required for different operating systems.
 3. Activate environment
    - `conda activate promotech_env`
-4. Download the models from [here](http://www.cs.mun.ca/~lourdes/public/PromoTech_models/](https://www.dropbox.com/scl/fo/qffb7qqgmbm29nmrh7ywv/ACKf_Pgg7ZWs_PG6aG9AaAQ?rlkey=jwwoezvuqxlc37e4cfjkrrv3o&dl=0)
+4. Download the models from [here](https://www.dropbox.com/scl/fo/qffb7qqgmbm29nmrh7ywv/ACKf_Pgg7ZWs_PG6aG9AaAQ?rlkey=jwwoezvuqxlc37e4cfjkrrv3o&dl=0)
 5. Uncompress the two Random Forest models with *.zip* format and save them at the [*models* folder](models/). The resulting files are *models/RF-HOT.model* and *models/RF-TETRA.model*
 6. Make sure all files required to run Promotech are available in promotech's folder
 
